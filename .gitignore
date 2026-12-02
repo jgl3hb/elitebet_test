@@ -1,0 +1,13 @@
+.agents/
+captures/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.pem
+*.har
+.env
+.env.*
+waf_cooldown_state.json
