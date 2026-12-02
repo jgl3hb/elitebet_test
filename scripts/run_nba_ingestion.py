@@ -133,8 +133,8 @@ def main() -> int:
     parser.add_argument("--no-cache", action="store_true", help="Bypass local disk cache and fetch fresh responses")
     parser.add_argument("--min-delay", type=float, default=1.2, help="Minimum delay in seconds between live requests")
     parser.add_argument("--max-jitter", type=float, default=1.0, help="Additional random jitter in seconds")
-    parser.add_argument("--output-json", default=str(REPO_ROOT / "samples" / "nba_odds.json"))
-    parser.add_argument("--output-csv", default=str(REPO_ROOT / "samples" / "nba_odds.csv"))
+    parser.add_argument("--output-json", default=str(REPO_ROOT / "scraped_lines" / "nba_odds.json"))
+    parser.add_argument("--output-csv", default=str(REPO_ROOT / "scraped_lines" / "nba_odds.csv"))
     args = parser.parse_args()
 
     try:

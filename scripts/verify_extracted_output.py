@@ -112,7 +112,7 @@ def main() -> int:
     parser.add_argument(
         "json_path",
         nargs="?",
-        default=str(REPO_ROOT / "samples" / "nba_odds.json"),
+        default=str(REPO_ROOT / "scraped_lines" / "nba_odds.json"),
     )
     args = parser.parse_args()
     path = Path(args.json_path)
